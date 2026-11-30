@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-11-27T12:58:32+00:00",
+  "updated_at": "2026-11-30T14:14:49+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
+    {
+      "id": "tmc-transformers-india-limited",
+      "name": "Tmc Transformers (India) Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "RHP filing, 30 Nov 2026",
+      "stage": "RHP",
+      "filed_date": "2026-11-30",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html"
+    },
+    {
+      "id": "travelstack-tech-limited",
+      "name": "Travelstack Tech Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "RHP filing, 30 Nov 2026",
+      "stage": "RHP",
+      "filed_date": "2026-11-30",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html"
+    },
+    {
+      "id": "encube-ethicals-limited",
+      "name": "Encube Ethicals Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "RHP filing, 28 Nov 2026",
+      "stage": "RHP",
+      "filed_date": "2026-11-28",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html"
+    },
     {
       "id": "swaraj-green-power-and-fuel-limited",
       "name": "Swaraj Green Power and Fuel Limited",
