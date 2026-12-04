@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-03T02:56:54+00:00",
+  "updated_at": "2026-12-04T04:42:39+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
-    {
-      "id": "gujarat-victory-forgings-limited",
-      "name": "Gujarat Victory Forgings Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "RHP filing, 2 Dec 2026",
-      "stage": "RHP",
-      "filed_date": "2026-12-02",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html"
-    },
     {
       "id": "mehta-hitech-industries-limited",
       "name": "Mehta Hitech Industries Limited",
@@ -21,6 +11,26 @@
       "stage": "RHP",
       "filed_date": "2026-12-01",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html"
+    },
+    {
+      "id": "razorpay-software-limited",
+      "name": "Razorpay Software Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 3 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-03",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/razorpay-software-limited-udrhp-i_83084.html"
+    },
+    {
+      "id": "maharashtra-state-electricity-distribution-company-limited",
+      "name": "Maharashtra State Electricity Distribution Company Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 2 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-02",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/maharashtra-state-electricity-distribution-company-limited-drhp_83102.html"
     },
     {
       "id": "meganet-technologies-global-limited",
@@ -241,26 +251,6 @@
       "stage": "DRHP",
       "filed_date": "2026-10-21",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/tablespace-technologies-limited-addendum-to-drhp_105343.html"
-    },
-    {
-      "id": "paramotor-digital-technology-limited",
-      "name": "Paramotor Digital Technology Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 14 Oct 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-10-14",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/paramotor-digital-technology-limited-udrhp-i_105258.html"
-    },
-    {
-      "id": "soleos-energy-limited",
-      "name": "Soleos Energy Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 13 Oct 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-10-13",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/soleos-energy-limited-drhp_105196.html"
     }
   ]
 }
