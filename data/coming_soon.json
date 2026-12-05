@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-04T04:42:39+00:00",
+  "updated_at": "2026-12-05T12:28:21+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
-    {
-      "id": "mehta-hitech-industries-limited",
-      "name": "Mehta Hitech Industries Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "RHP filing, 1 Dec 2026",
-      "stage": "RHP",
-      "filed_date": "2026-12-01",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html"
-    },
     {
       "id": "razorpay-software-limited",
       "name": "Razorpay Software Limited",
