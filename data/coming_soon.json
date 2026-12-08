@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:00:36+00:00",
+  "updated_at": "2026-12-08T14:48:15+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
     {
@@ -11,16 +11,6 @@
       "stage": "RHP",
       "filed_date": "2026-12-07",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
-    },
-    {
-      "id": "oravel-stays-limited",
-      "name": "Oravel Stays Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "RHP filing, 6 Dec 2026",
-      "stage": "RHP",
-      "filed_date": "2026-12-06",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html"
     },
     {
       "id": "razorpay-software-limited",
