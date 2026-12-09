@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-08T14:48:15+00:00",
+  "updated_at": "2026-12-09T17:12:38+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
     {
-      "id": "atomberg-technologies-limited",
-      "name": "Atomberg Technologies Limited",
+      "id": "phonepe-limited",
+      "name": "PhonePe Limited",
       "type": "mainboard",
       "exchange": null,
-      "expected": "RHP filing, 7 Dec 2026",
-      "stage": "RHP",
-      "filed_date": "2026-12-07",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
+      "expected": "DRHP filing, 8 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-08",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/phonepe-limited-addendum-cum-corrigendum-to-the-udrhp-i_106151.html"
     },
     {
       "id": "razorpay-software-limited",
@@ -231,16 +231,6 @@
       "stage": "DRHP",
       "filed_date": "2026-10-21",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/hunger-pangs-limited-drhp_105347.html"
-    },
-    {
-      "id": "tablespace-technologies-limited",
-      "name": "Tablespace Technologies Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 21 Oct 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-10-21",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/tablespace-technologies-limited-addendum-to-drhp_105343.html"
     }
   ]
 }
