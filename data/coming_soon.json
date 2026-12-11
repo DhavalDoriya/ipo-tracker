@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-09T17:12:38+00:00",
+  "updated_at": "2026-12-11T19:58:58+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
+    {
+      "id": "appl-containers-limited",
+      "name": "APPL Containers Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "RHP filing, 11 Dec 2026",
+      "stage": "RHP",
+      "filed_date": "2026-12-11",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html"
+    },
     {
       "id": "phonepe-limited",
       "name": "PhonePe Limited",
@@ -171,16 +181,6 @@
       "stage": "DRHP",
       "filed_date": "2026-11-09",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/snva-traveltech-limited-udrhp_105682.html"
-    },
-    {
-      "id": "sillverton-industries-limited",
-      "name": "Sillverton Industries Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 7 Nov 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-11-07",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sillverton-industries-limited-addendum-to-drhp_105681.html"
     },
     {
       "id": "south-eastern-coalfields-limited",
