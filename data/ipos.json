@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:58:53+00:00",
+  "updated_at": "2026-12-12T18:47:01+00:00",
   "source": "Groww IPO page",
   "ipos": [
     {
@@ -187,7 +187,7 @@
       "name": "Incred Holdings",
       "type": "mainboard",
       "exchange": null,
-      "status": "open",
+      "status": "closed",
       "open_date": "2026-12-09",
       "close_date": "2026-12-11",
       "listing_date": "2026-12-16",
@@ -208,7 +208,7 @@
       "name": "Aditya Creative",
       "type": "sme",
       "exchange": null,
-      "status": "open",
+      "status": "closed",
       "open_date": "2026-12-09",
       "close_date": "2026-12-11",
       "listing_date": "2026-12-16",
@@ -229,7 +229,7 @@
       "name": "Veritas Finance",
       "type": "mainboard",
       "exchange": null,
-      "status": "open",
+      "status": "closed",
       "open_date": "2026-12-09",
       "close_date": "2026-12-11",
       "listing_date": "2026-12-16",
@@ -250,7 +250,7 @@
       "name": "Sobo Films Holding",
       "type": "sme",
       "exchange": null,
-      "status": "open",
+      "status": "closed",
       "open_date": "2026-12-09",
       "close_date": "2026-12-11",
       "listing_date": "2026-12-16",
