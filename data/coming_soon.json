@@ -1,16 +1,26 @@
 {
-  "updated_at": "2026-12-11T19:58:58+00:00",
+  "updated_at": "2026-12-14T19:54:19+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
     {
-      "id": "appl-containers-limited",
-      "name": "APPL Containers Limited",
+      "id": "hotel-polo-towers-limited",
+      "name": "Hotel Polo Towers Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "RHP filing, 14 Dec 2026",
+      "stage": "RHP",
+      "filed_date": "2026-12-14",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html"
+    },
+    {
+      "id": "ujin-pharma-limited",
+      "name": "Ujin Pharma Limited",
       "type": "mainboard",
       "exchange": null,
       "expected": "RHP filing, 11 Dec 2026",
       "stage": "RHP",
       "filed_date": "2026-12-11",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html"
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/ujin-pharma-limited-rhp_106261.html"
     },
     {
       "id": "phonepe-limited",
@@ -191,16 +201,6 @@
       "stage": "DRHP",
       "filed_date": "2026-11-04",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/south-eastern-coalfields-limited-drhp_105620.html"
-    },
-    {
-      "id": "carlsberg-india-limited",
-      "name": "Carlsberg India Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 29 Oct 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-10-29",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/carlsberg-india-limited-udrhp-1_105485.html"
     },
     {
       "id": "intellius-recode-limited",
