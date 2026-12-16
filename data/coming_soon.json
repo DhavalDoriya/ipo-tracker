@@ -1,16 +1,26 @@
 {
-  "updated_at": "2026-12-15T23:40:35+00:00",
+  "updated_at": "2026-12-16T14:45:33+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
     {
-      "id": "hotel-polo-towers-limited",
-      "name": "Hotel Polo Towers Limited",
+      "id": "krishna-buildspace-limited",
+      "name": "Krishna Buildspace Limited",
       "type": "mainboard",
       "exchange": null,
-      "expected": "RHP filing, 14 Dec 2026",
+      "expected": "RHP filing, 16 Dec 2026",
       "stage": "RHP",
-      "filed_date": "2026-12-14",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html"
+      "filed_date": "2026-12-16",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html"
+    },
+    {
+      "id": "supreet-chemicals-limited",
+      "name": "Supreet Chemicals Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "RHP filing, 16 Dec 2026",
+      "stage": "RHP",
+      "filed_date": "2026-12-16",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
     },
     {
       "id": "neolite-zkw-lightings-limited",
