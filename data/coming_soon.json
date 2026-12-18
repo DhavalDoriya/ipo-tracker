@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:20:52+00:00",
+  "updated_at": "2026-12-18T09:57:39+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
     {
@@ -13,16 +13,6 @@
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html"
     },
     {
-      "id": "krishna-buildspace-limited",
-      "name": "Krishna Buildspace Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "RHP filing, 16 Dec 2026",
-      "stage": "RHP",
-      "filed_date": "2026-12-16",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html"
-    },
-    {
       "id": "supreet-chemicals-limited",
       "name": "Supreet Chemicals Limited",
       "type": "mainboard",
@@ -31,6 +21,46 @@
       "stage": "RHP",
       "filed_date": "2026-12-16",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
+    },
+    {
+      "id": "eco-fuel-systems-india-limited",
+      "name": "Eco Fuel Systems (India) Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 18 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-18",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/eco-fuel-systems-india-limited-rhp_106359.html"
+    },
+    {
+      "id": "prasaditya-arc-limited",
+      "name": "Prasaditya Arc Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 17 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-17",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/prasaditya-arc-limited-drhp_106354.html"
+    },
+    {
+      "id": "navi-limited",
+      "name": "Navi Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 17 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-17",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/navi-limited-drhp_106341.html"
+    },
+    {
+      "id": "inox-air-products-limited",
+      "name": "Inox Air Products Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 17 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-17",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/inox-air-products-limited-addendum-to-drhp_106339.html"
     },
     {
       "id": "neolite-zkw-lightings-limited",
@@ -221,26 +251,6 @@
       "stage": "DRHP",
       "filed_date": "2026-11-04",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/south-eastern-coalfields-limited-drhp_105620.html"
-    },
-    {
-      "id": "intellius-recode-limited",
-      "name": "Intellius Recode Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 27 Oct 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-10-27",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/intellius-recode-limited-notice-to-investors_105445.html"
-    },
-    {
-      "id": "gamp-services-limited",
-      "name": "GAMP Services Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 21 Oct 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-10-21",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/gamp-services-limited-drhp_105424.html"
     }
   ]
 }
