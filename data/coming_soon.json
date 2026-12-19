@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-18T09:57:39+00:00",
+  "updated_at": "2026-12-19T09:33:43+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
-    {
-      "id": "sagar-defence-engineering-limite",
-      "name": "Sagar Defence Engineering Limite",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "RHP filing, 16 Dec 2026",
-      "stage": "RHP",
-      "filed_date": "2026-12-16",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html"
-    },
-    {
-      "id": "supreet-chemicals-limited",
-      "name": "Supreet Chemicals Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "RHP filing, 16 Dec 2026",
-      "stage": "RHP",
-      "filed_date": "2026-12-16",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
-    },
     {
       "id": "eco-fuel-systems-india-limited",
       "name": "Eco Fuel Systems (India) Limited",
@@ -171,16 +151,6 @@
       "stage": "DRHP",
       "filed_date": "2026-11-19",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/eldorado-agritech-limited-addendum-to-the-drhp_105811.html"
-    },
-    {
-      "id": "sagar-defence-engineering-limited",
-      "name": "Sagar Defence Engineering Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 19 Nov 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-11-19",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html"
     },
     {
       "id": "il-jin-electronics-india-limited",
