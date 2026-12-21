@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:40:27+00:00",
+  "updated_at": "2026-12-21T11:03:03+00:00",
   "source": "Groww IPO page",
   "ipos": [
     {
@@ -15,7 +15,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "3.73x",
+      "subscription": "8.34x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/appl-containers-ipo"
@@ -33,7 +33,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "0.09x",
+      "subscription": "1.07x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/hotel-polo-towers-ipo"
@@ -51,7 +51,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "1.41x",
+      "subscription": "9.29x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/ujin-pharma-ipo"
@@ -69,7 +69,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "2.32x",
+      "subscription": "64.51x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/carlsberg-india-ipo"
@@ -87,7 +87,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "0.02x",
+      "subscription": "0.17x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/ndr-invit-trust-ipo"
@@ -105,7 +105,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "2.93x",
+      "subscription": "14.30x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/anjali-labtech-ipo"
@@ -177,7 +177,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "1.51x",
+      "subscription": "4.00x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/harit-industries-ipo"
@@ -195,7 +195,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "1.55x",
+      "subscription": "2.63x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/apar-advertisers-ipo"
@@ -205,7 +205,7 @@
       "name": "Ecofuel Systems India",
       "type": "sme",
       "exchange": null,
-      "status": "upcoming",
+      "status": "open",
       "open_date": "2026-12-21",
       "close_date": "2026-12-23",
       "listing_date": null,
@@ -213,10 +213,28 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "0.00x",
+      "subscription": "0.39x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/ecofuel-systems-india-ipo"
+    },
+    {
+      "id": "neptune-holidays",
+      "name": "Neptune Holidays",
+      "type": "sme",
+      "exchange": null,
+      "status": "open",
+      "open_date": "2026-12-21",
+      "close_date": "2026-12-23",
+      "listing_date": null,
+      "offer_price": null,
+      "list_price": null,
+      "lot_size": null,
+      "issue_size": null,
+      "subscription": "0.01x",
+      "subscription_breakup": null,
+      "gmp": null,
+      "source_url": "https://groww.in/ipo/neptune-holidays-ipo"
     },
     {
       "id": "maharaja-polyfab",
@@ -1012,27 +1030,6 @@
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/mahanadi-coalfields-ipo"
-    },
-    {
-      "id": "crystal-crop-protection",
-      "name": "Crystal Crop Protection",
-      "type": "mainboard",
-      "exchange": null,
-      "status": "listed",
-      "open_date": "2026-11-18",
-      "close_date": "2026-11-20",
-      "listing_date": "2026-11-26",
-      "offer_price": {
-        "min": 272,
-        "max": 272
-      },
-      "list_price": 278,
-      "lot_size": null,
-      "issue_size": null,
-      "subscription": "16.63x",
-      "subscription_breakup": null,
-      "gmp": null,
-      "source_url": "https://groww.in/ipo/crystal-crop-protection-ipo"
     }
   ]
 }
