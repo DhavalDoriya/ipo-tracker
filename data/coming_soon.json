@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-21T11:03:15+00:00",
+  "updated_at": "2026-12-22T10:39:50+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
+    {
+      "id": "oswal-cables-limited",
+      "name": "Oswal Cables Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "RHP filing, 21 Dec 2026",
+      "stage": "RHP",
+      "filed_date": "2026-12-21",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html"
+    },
     {
       "id": "cotec-healthcare-limited",
       "name": "Cotec Healthcare Limited",
@@ -21,6 +31,16 @@
       "stage": "DRHP",
       "filed_date": "2026-12-21",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/chandan-steel-limited-udrhp-1_106383.html"
+    },
+    {
+      "id": "saffron-speciality-papers-limited",
+      "name": "Saffron Speciality Papers Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 18 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-18",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/saffron-speciality-papers-limited-drhp_106407.html"
     },
     {
       "id": "eco-fuel-systems-india-limited",
@@ -71,16 +91,6 @@
       "stage": "DRHP",
       "filed_date": "2026-12-12",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/neolite-zkw-lightings-limited-corrigendum-to-drhp_106288.html"
-    },
-    {
-      "id": "oswal-cables-limited",
-      "name": "Oswal Cables Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 11 Dec 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-12-11",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-addendum-drhp_106389.html"
     },
     {
       "id": "phonepe-limited",
@@ -231,16 +241,6 @@
       "stage": "DRHP",
       "filed_date": "2026-11-12",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/learnfluence-education-limited-addendum-to-drhp_105776.html"
-    },
-    {
-      "id": "hindustan-coca-cola-holdings-limited",
-      "name": "Hindustan Coca-Cola Holdings Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 12 Nov 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-11-12",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/hindustan-coca-cola-holdings-limited-drhp_105729.html"
     }
   ]
 }
