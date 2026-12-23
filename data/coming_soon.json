@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-22T10:39:50+00:00",
+  "updated_at": "2026-12-23T10:41:54+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
+    {
+      "id": "shriram-food-industry-limited-red-herring-prospectus-shriram-food-industry-limited",
+      "name": "Shriram Food Industry Limited - Red Herring Prospectus Shriram Food Industry Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "RHP filing, 23 Dec 2026",
+      "stage": "RHP",
+      "filed_date": "2026-12-23",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html"
+    },
     {
       "id": "oswal-cables-limited",
       "name": "Oswal Cables Limited",
@@ -11,6 +21,16 @@
       "stage": "RHP",
       "filed_date": "2026-12-21",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html"
+    },
+    {
+      "id": "absolute-projects-india-limited",
+      "name": "Absolute Projects (India) Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 22 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-22",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/absolute-projects-india-limited-addendum-to-drhp_106448.html"
     },
     {
       "id": "cotec-healthcare-limited",
@@ -231,16 +251,6 @@
       "stage": "DRHP",
       "filed_date": "2026-11-13",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sitaram-denims-india-ltd-drhp_105736.html"
-    },
-    {
-      "id": "learnfluence-education-limited",
-      "name": "Learnfluence Education Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 12 Nov 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-11-12",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/learnfluence-education-limited-addendum-to-drhp_105776.html"
     }
   ]
 }
