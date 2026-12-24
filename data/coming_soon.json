@@ -1,26 +1,16 @@
 {
-  "updated_at": "2026-12-23T10:41:54+00:00",
+  "updated_at": "2026-12-24T10:49:25+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
     {
-      "id": "shriram-food-industry-limited-red-herring-prospectus-shriram-food-industry-limited",
-      "name": "Shriram Food Industry Limited - Red Herring Prospectus Shriram Food Industry Limited",
+      "id": "acko-technology-services-limited",
+      "name": "Acko Technology & Services Limited",
       "type": "mainboard",
       "exchange": null,
-      "expected": "RHP filing, 23 Dec 2026",
-      "stage": "RHP",
-      "filed_date": "2026-12-23",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html"
-    },
-    {
-      "id": "oswal-cables-limited",
-      "name": "Oswal Cables Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "RHP filing, 21 Dec 2026",
-      "stage": "RHP",
-      "filed_date": "2026-12-21",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html"
+      "expected": "DRHP filing, 24 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-24",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/acko-technology-and-services-limited-drhp_106477.html"
     },
     {
       "id": "absolute-projects-india-limited",
@@ -61,16 +51,6 @@
       "stage": "DRHP",
       "filed_date": "2026-12-18",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/saffron-speciality-papers-limited-drhp_106407.html"
-    },
-    {
-      "id": "eco-fuel-systems-india-limited",
-      "name": "Eco Fuel Systems (India) Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 18 Dec 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-12-18",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/eco-fuel-systems-india-limited-rhp_106359.html"
     },
     {
       "id": "prasaditya-arc-limited",
