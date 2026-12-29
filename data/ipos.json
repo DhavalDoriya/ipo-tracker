@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:10:49+00:00",
+  "updated_at": "2026-12-29T11:29:24+00:00",
   "source": "Groww IPO page",
   "ipos": [
     {
@@ -15,7 +15,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "1.63x",
+      "subscription": "3.26x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/transline-technologies-ipo"
@@ -33,7 +33,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "0.42x",
+      "subscription": "1.32x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/oswal-cables-ipo"
@@ -51,7 +51,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "2.82x",
+      "subscription": "5.65x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/shriram-food-industry-ipo"
@@ -69,7 +69,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "34.46x",
+      "subscription": "177.18x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/conceptia-technologies-ipo"
@@ -184,7 +184,7 @@
       "name": "Ecofuel Systems India",
       "type": "sme",
       "exchange": null,
-      "status": "closed",
+      "status": "listed",
       "open_date": "2026-12-21",
       "close_date": "2026-12-23",
       "listing_date": "2026-12-29",
@@ -192,7 +192,7 @@
         "min": 108,
         "max": 108
       },
-      "list_price": null,
+      "list_price": 90,
       "lot_size": null,
       "issue_size": null,
       "subscription": "3.71x",
@@ -205,7 +205,7 @@
       "name": "Neptune Holidays",
       "type": "sme",
       "exchange": null,
-      "status": "closed",
+      "status": "listed",
       "open_date": "2026-12-21",
       "close_date": "2026-12-23",
       "listing_date": "2026-12-29",
@@ -213,7 +213,7 @@
         "min": 72,
         "max": 72
       },
-      "list_price": null,
+      "list_price": 72,
       "lot_size": null,
       "issue_size": null,
       "subscription": "1.11x",

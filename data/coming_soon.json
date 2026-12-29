@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-24T10:49:25+00:00",
+  "updated_at": "2026-12-29T11:29:29+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
+    {
+      "id": "s-d-international-limited",
+      "name": "S.D. International Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 29 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-29",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/s-d-international-limited-addendum-to-drhp_106515.html"
+    },
+    {
+      "id": "battery-smart-limited",
+      "name": "Battery Smart Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 29 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-29",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/battery-smart-limited-drhp_106505.html"
+    },
     {
       "id": "acko-technology-services-limited",
       "name": "Acko Technology & Services Limited",
@@ -211,26 +231,6 @@
       "stage": "DRHP",
       "filed_date": "2026-11-17",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/il-jin-electronics-india-limited-drhp_105795.html"
-    },
-    {
-      "id": "rediff-com-india-limited",
-      "name": "Rediff com India Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 14 Nov 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-11-14",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/rediff-com-india-limited-udrhp-i_105794.html"
-    },
-    {
-      "id": "sitaram-denims-india-ltd",
-      "name": "Sitaram Denims India Ltd",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 13 Nov 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-11-13",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sitaram-denims-india-ltd-drhp_105736.html"
     }
   ]
 }
