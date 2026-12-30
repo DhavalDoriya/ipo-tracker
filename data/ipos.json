@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:29:24+00:00",
+  "updated_at": "2026-12-30T11:07:22+00:00",
   "source": "Groww IPO page",
   "ipos": [
     {
@@ -15,7 +15,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "3.26x",
+      "subscription": "11.25x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/transline-technologies-ipo"
@@ -33,7 +33,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "1.32x",
+      "subscription": "5.38x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/oswal-cables-ipo"
@@ -51,7 +51,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "5.65x",
+      "subscription": "11.72x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/shriram-food-industry-ipo"
@@ -69,7 +69,7 @@
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
-      "subscription": "177.18x",
+      "subscription": "907.47x",
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/conceptia-technologies-ipo"
@@ -79,15 +79,15 @@
       "name": "NDR INVIT Trust",
       "type": "mainboard",
       "exchange": null,
-      "status": "closed",
+      "status": "listed",
       "open_date": "2026-12-18",
       "close_date": "2026-12-22",
-      "listing_date": "2026-12-31",
+      "listing_date": "2026-12-30",
       "offer_price": {
         "min": 145,
         "max": 145
       },
-      "list_price": null,
+      "list_price": 143.53,
       "lot_size": null,
       "issue_size": null,
       "subscription": "0.74x",
@@ -100,7 +100,7 @@
       "name": "Supreet Chemicals",
       "type": "mainboard",
       "exchange": null,
-      "status": "closed",
+      "status": "listed",
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "listing_date": "2026-12-30",
@@ -108,7 +108,7 @@
         "min": 142,
         "max": 142
       },
-      "list_price": null,
+      "list_price": 153,
       "lot_size": null,
       "issue_size": null,
       "subscription": "42.14x",
@@ -121,7 +121,7 @@
       "name": "Krishna Buildspace",
       "type": "mainboard",
       "exchange": null,
-      "status": "closed",
+      "status": "listed",
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "listing_date": "2026-12-30",
@@ -129,7 +129,7 @@
         "min": 136,
         "max": 136
       },
-      "list_price": null,
+      "list_price": 138.99,
       "lot_size": null,
       "issue_size": null,
       "subscription": "6.28x",
@@ -142,7 +142,7 @@
       "name": "Sagar Defence Engineering",
       "type": "mainboard",
       "exchange": null,
-      "status": "closed",
+      "status": "listed",
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "listing_date": "2026-12-30",
@@ -150,7 +150,7 @@
         "min": 98,
         "max": 98
       },
-      "list_price": null,
+      "list_price": 105,
       "lot_size": null,
       "issue_size": null,
       "subscription": "1.72x",
@@ -163,7 +163,7 @@
       "name": "Maharaja Polyfab",
       "type": "sme",
       "exchange": null,
-      "status": "closed",
+      "status": "listed",
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "listing_date": "2026-12-30",
@@ -171,7 +171,7 @@
         "min": 84,
         "max": 84
       },
-      "list_price": null,
+      "list_price": 84,
       "lot_size": null,
       "issue_size": null,
       "subscription": "0.00x",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:29:29+00:00",
+  "updated_at": "2026-12-30T11:07:29+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
     {
@@ -21,6 +21,16 @@
       "stage": "DRHP",
       "filed_date": "2026-12-29",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/battery-smart-limited-drhp_106505.html"
+    },
+    {
+      "id": "fareye-technologies-limited",
+      "name": "FarEye Technologies Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 28 Dec 2026",
+      "stage": "DRHP",
+      "filed_date": "2026-12-28",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/fareye-technologies-limited-drhp_106536.html"
     },
     {
       "id": "acko-technology-services-limited",
@@ -221,16 +231,6 @@
       "stage": "DRHP",
       "filed_date": "2026-11-19",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/eldorado-agritech-limited-addendum-to-the-drhp_105811.html"
-    },
-    {
-      "id": "il-jin-electronics-india-limited",
-      "name": "Il Jin Electronics (India) Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 17 Nov 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-11-17",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/il-jin-electronics-india-limited-drhp_105795.html"
     }
   ]
 }
