@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:07:22+00:00",
+  "updated_at": "2026-12-31T11:26:51+00:00",
   "source": "Groww IPO page",
   "ipos": [
     {
@@ -7,11 +7,14 @@
       "name": "Transline Technologies",
       "type": "mainboard",
       "exchange": null,
-      "status": "open",
+      "status": "closed",
       "open_date": "2026-12-28",
       "close_date": "2026-12-30",
-      "listing_date": null,
-      "offer_price": null,
+      "listing_date": "2027-01-04",
+      "offer_price": {
+        "min": 265,
+        "max": 265
+      },
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
@@ -25,11 +28,14 @@
       "name": "Oswal Cables",
       "type": "mainboard",
       "exchange": null,
-      "status": "open",
+      "status": "closed",
       "open_date": "2026-12-28",
       "close_date": "2026-12-30",
-      "listing_date": null,
-      "offer_price": null,
+      "listing_date": "2027-01-04",
+      "offer_price": {
+        "min": 106,
+        "max": 106
+      },
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
@@ -39,33 +45,18 @@
       "source_url": "https://groww.in/ipo/oswal-cables-ipo"
     },
     {
-      "id": "shriram-food-industry",
-      "name": "Shriram Food Industry",
-      "type": "mainboard",
-      "exchange": null,
-      "status": "open",
-      "open_date": "2026-12-28",
-      "close_date": "2026-12-30",
-      "listing_date": null,
-      "offer_price": null,
-      "list_price": null,
-      "lot_size": null,
-      "issue_size": null,
-      "subscription": "11.72x",
-      "subscription_breakup": null,
-      "gmp": null,
-      "source_url": "https://groww.in/ipo/shriram-food-industry-ipo"
-    },
-    {
       "id": "conceptia-technologies",
       "name": "Conceptia Technologies",
       "type": "sme",
       "exchange": null,
-      "status": "open",
+      "status": "closed",
       "open_date": "2026-12-28",
       "close_date": "2026-12-30",
-      "listing_date": null,
-      "offer_price": null,
+      "listing_date": "2027-01-04",
+      "offer_price": {
+        "min": 81,
+        "max": 81
+      },
       "list_price": null,
       "lot_size": null,
       "issue_size": null,
@@ -73,6 +64,27 @@
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/conceptia-technologies-ipo"
+    },
+    {
+      "id": "shriram-food-industry",
+      "name": "Shriram Food Industry",
+      "type": "mainboard",
+      "exchange": null,
+      "status": "closed",
+      "open_date": "2026-12-28",
+      "close_date": "2026-12-30",
+      "listing_date": "2027-01-01",
+      "offer_price": {
+        "min": 57,
+        "max": 57
+      },
+      "list_price": null,
+      "lot_size": null,
+      "issue_size": null,
+      "subscription": "11.72x",
+      "subscription_breakup": null,
+      "gmp": null,
+      "source_url": "https://groww.in/ipo/shriram-food-industry-ipo"
     },
     {
       "id": "ndr-invit-trust",
@@ -1060,27 +1072,6 @@
       "subscription_breakup": null,
       "gmp": null,
       "source_url": "https://groww.in/ipo/airpro-technology-ipo"
-    },
-    {
-      "id": "foodlink-f-b-holdings",
-      "name": "Foodlink F&B Holdings",
-      "type": "mainboard",
-      "exchange": null,
-      "status": "listed",
-      "open_date": "2026-11-26",
-      "close_date": "2026-11-30",
-      "listing_date": "2026-12-03",
-      "offer_price": {
-        "min": 191,
-        "max": 191
-      },
-      "list_price": 192,
-      "lot_size": null,
-      "issue_size": null,
-      "subscription": "3.04x",
-      "subscription_breakup": null,
-      "gmp": null,
-      "source_url": "https://groww.in/ipo/foodlink-fb-holdings-ipo"
     }
   ]
 }
