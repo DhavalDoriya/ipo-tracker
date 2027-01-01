@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-31T11:26:57+00:00",
+  "updated_at": "2027-01-01T11:41:27+00:00",
   "source": "SEBI public issue filings (RHP), SEBI public issue filings (DRHP)",
   "ipos": [
+    {
+      "id": "aggcon-equipments-limited",
+      "name": "Aggcon Equipments Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 1 Jan 2027",
+      "stage": "DRHP",
+      "filed_date": "2027-01-01",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/aggcon-equipments-limited-drhp_106613.html"
+    },
+    {
+      "id": "zepto-limited",
+      "name": "Zepto Limited",
+      "type": "mainboard",
+      "exchange": null,
+      "expected": "DRHP filing, 1 Jan 2027",
+      "stage": "DRHP",
+      "filed_date": "2027-01-01",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/zepto-limited-addendum-to-udrhp-i_106611.html"
+    },
     {
       "id": "straive-limited",
       "name": "Straive Limited",
@@ -221,26 +241,6 @@
       "stage": "DRHP",
       "filed_date": "2026-11-23",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/pride-hotels-limited-addendum-to-the-drhp_105935.html"
-    },
-    {
-      "id": "chartered-speed-limited-addendum-to-the-drhp",
-      "name": "Chartered Speed Limited_Addendum to the DRHP",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 19 Nov 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-11-19",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/chartered-speed-limited-addendum-to-the-drhp_105815.html"
-    },
-    {
-      "id": "eldorado-agritech-limited",
-      "name": "Eldorado Agritech Limited",
-      "type": "mainboard",
-      "exchange": null,
-      "expected": "DRHP filing, 19 Nov 2026",
-      "stage": "DRHP",
-      "filed_date": "2026-11-19",
-      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/eldorado-agritech-limited-addendum-to-the-drhp_105811.html"
     }
   ]
 }
